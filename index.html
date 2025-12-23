@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salim | Freelance Web Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Language Toggle -->
+    <button id="languageToggle" class="lang-toggle" aria-label="Switch language">
+        <span class="lang-text">AR</span>
+        <i class="fas fa-globe"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SALIM</a>
+            <ul class="nav-menu">
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title" data-i18n="hero.title">SALIM</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Freelance Web Designer & Landing Page Expert</p>
+            <p class="hero-desc" data-i18n="hero.desc">I craft high-converting, visually stunning digital experiences that help brands stand out and achieve measurable results.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary" data-i18n="hero.btnPortfolio">View Portfolio</a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="hero.btnContact">Contact Me</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-i18n="about.greeting">Hello, I'm Salim — a dedicated web designer from Algeria.</h3>
+                    <p data-i18n="about.para1">With over 5 years of freelance experience, I specialize in creating impactful landing pages and portfolio websites that are not just beautiful, but are engineered to convert visitors into clients.</p>
+                    <p data-i18n="about.para2">My approach blends strategic thinking with meticulous design. I believe every pixel and line of code should serve a purpose: to enhance user experience, communicate your brand's value, and drive your business goals forward.</p>
+                    <p data-i18n="about.para3">I work closely with each client to understand their vision, ensuring the final product exceeds expectations and delivers tangible results.</p>
+                    <div class="about-contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="about.location">Algeria</span></p>
+                        <p><i class="fas fa-envelope"></i> zoroixe3@gmail.com</p>
+                        <p><i class="fab fa-whatsapp"></i> +213 562 176 987</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder for personal photo. Replace src with actual image later -->
+                    <img src="photo_2025-12-23_13-56-47.jpg" alt="Salim - Freelance Web Designer" id="personalPhoto">
+                    <div class="image-frame"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding bg-dark">
+        <div class="container">
+            <h2 class="section-title" data-i18n="services.title">My Services</h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">I offer tailored solutions to bring your digital vision to life.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 data-i18n="services.webDesign.title">Web Design</h3>
+                    <p data-i18n="services.webDesign.desc">Custom, responsive website designs that reflect your brand identity and engage your audience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3 data-i18n="services.landingPages.title">Landing Pages</h3>
+                    <p data-i18n="services.landingPages.desc">High-converting landing pages focused on a single objective, designed to maximize your campaign's ROI.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3 data-i18n="services.portfolio.title">Portfolio Websites</h3>
+                    <p data-i18n="services.portfolio.desc">Elegant online portfolios for creatives and professionals to showcase their work and attract opportunities.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3 data-i18n="services.uiux.title">UI/UX Design</h3>
+                    <p data-i18n="services.uiux.desc">User-centered interface and experience design that makes your digital product intuitive and enjoyable to use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills.title">Skills & Expertise</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">A blend of creative and technical proficiency to execute projects from concept to launch.</p>
+            <div class="skills-container">
+                <div class="skill">
+                    <div class="skill-info">
+                        <span data-i18n="skills.html.title">HTML / CSS</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-level" data-level="95"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span data-i18n="skills.js.title">JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-level" data-level="85"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span data-i18n="skills.uiuxSkill.title">UI/UX Design</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-level" data-level="90"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span data-i18n="skills.responsive.title">Responsive Design</span>
+                        <span>98%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-level" data-level="98"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span data-i18n="skills.performance.title">Performance Optimization</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-level" data-level="88"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding bg-dark">
+        <div class="container">
+            <h2 class="section-title" data-i18n="portfolio.title">Featured Work</h2>
+            <p class="section-subtitle" data-i18n="portfolio.subtitle">A selection of recent projects designed and developed for clients worldwide.</p>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-commerce Landing Page">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-i18n="portfolio.viewProject">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="portfolio.project1.title">E-commerce Landing Page</h3>
+                        <p data-i18n="portfolio.project1.desc">A high-converting product launch page with integrated checkout.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Finance Dashboard UI">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-i18n="portfolio.viewProject">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="portfolio.project2.title">Finance Dashboard UI</h3>
+                        <p data-i18n="portfolio.project2.desc">Complex data visualized in a clean, user-friendly interface.</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Photographer Portfolio">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-i18n="portfolio.viewProject">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="portfolio.project3.title">Photographer Portfolio</h3>
+                        <p data-i18n="portfolio.project3.desc">A visual-centric portfolio showcasing stunning photography.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-cta">
+                <a href="https://www.fiverr.com/salim_ssss" target="_blank" class="btn btn-primary" data-i18n="portfolio.btnFiverr">
+                    <i class="fab fa-fiverr"></i> View More on Fiverr
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section id="why" class="why section-padding">
+        <div class="container">
+            <h2 class="section-title" data-i18n="why.title">Why Choose Me?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-number">01</div>
+                    <h3 data-i18n="why.reason1.title">Result-Oriented Design</h3>
+                    <p data-i18n="why.reason1.desc">Every design decision is made with your business goals in mind, ensuring your website works as a powerful conversion tool.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">02</div>
+                    <h3 data-i18n="why.reason2.title">Clear Communication</h3>
+                    <p data-i18n="why.reason2.desc">I maintain transparent and prompt communication throughout the project, keeping you informed at every stage.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">03</div>
+                    <h3 data-i18n="why.reason3.title">Fast & Reliable Delivery</h3>
+                    <p data-i18n="why.reason3.desc">I respect deadlines and deliver high-quality work on time, every time. Your project's timeline is a priority.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">04</div>
+                    <h3 data-i18n="why.reason4.title">Ongoing Support</h3>
+                    <p data-i18n="why.reason4.desc">My service doesn't end at launch. I offer post-project support to ensure everything runs smoothly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding bg-dark">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact.title">Let's Work Together</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Have a project in mind? Get in touch, and let's discuss how we can bring your ideas to life.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3 data-i18n="contact.email">Email</h3>
+                            <a href="mailto:zoroixe3@gmail.com">zoroixe3@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h3 data-i18n="contact.whatsapp">WhatsApp</h3>
+                            <a href="https://wa.me/213562176987" target="_blank">+213 562 176 987</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-fiverr"></i></div>
+                        <div>
+                            <h3>Fiverr</h3>
+                            <a href="https://www.fiverr.com/salim_ssss" target="_blank" data-i18n="contact.fiverrCta">View My Profile & Hire Me</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <p data-i18n="contact.ctaText">Ready to start your project? Send me a message directly via email or WhatsApp for a quick response. I typically reply within a few hours.</p>
+                    <a href="mailto:zoroixe3@gmail.com" class="btn btn-primary" data-i18n="contact.btnEmail">Send an Email</a>
+                    <a href="https://wa.me/213562176987" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> <span data-i18n="contact.btnWhatsapp">Message on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">SALIM</a>
+                    <p class="footer-tagline" data-i18n="footer.tagline">Crafting digital experiences that convert.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 data-i18n="footer.connect">Connect</h4>
+                    <div class="social-icons">
+                        <a href="https://www.fiverr.com/salim_ssss" target="_blank" aria-label="Fiverr"><i class="fab fa-fiverr"></i></a>
+                        <a href="mailto:zoroixe3@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="https://wa.me/213562176987" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2023 Salim. All rights reserved. | Freelance Web Designer & Landing Page Specialist</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="script.js"></script>
+</body>
+</html>
